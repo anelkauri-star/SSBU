@@ -1,2 +1,2 @@
 # SSBU
-Mis notas y configuraciones personales.
+Mis notas y configuraciones personales 2.
